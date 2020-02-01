@@ -5,7 +5,7 @@
 ### Basics folders
 [Store](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
 
-[Animation](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
+[Animation](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Animation-(Folder))
 
 [Static](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
 
