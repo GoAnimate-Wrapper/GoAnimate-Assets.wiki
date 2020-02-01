@@ -12,9 +12,9 @@
 ### File formats
 [.SWF](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
 
-[.XML](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+[.XML](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/XML-file)
 
-[.MO](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+[.MO](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/MO-file)
 
 ### Active WIPS
 [Vidgets/Widgets](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
