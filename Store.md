@@ -26,4 +26,4 @@ To be added.
 ## Related Articles
 [SWF file](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file#swf-file)
 
-XML file
+[XML file](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/XML-file#xml-file)
