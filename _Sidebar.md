@@ -1,0 +1,24 @@
+Sidebar that is WIP
+
+Introduction will go here later :)
+
+### Basics folders
+[Store](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
+
+[Animation](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
+
+[Static](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
+
+### File formats
+[.SWF](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+
+[.XML](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+
+[.MO](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+
+### Active WIPS
+[Vidgets/Widgets](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+
+[CC Toon Adventure](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+
+[Bug Fixes](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
