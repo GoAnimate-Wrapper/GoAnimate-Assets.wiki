@@ -1,6 +1,6 @@
-Sidebar that is WIP
+## Navigator
 
-Introduction will go here later :)
+[Introduction for newbies :)](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Introduction)
 
 ### Basics folders
 [Store](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
