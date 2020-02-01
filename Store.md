@@ -24,6 +24,6 @@ The store path is where files related to themes are stored. At the base of the f
 To be added.
 
 ## Related Articles
-SWF file //to be added
-XML file //to be added
+[SWF file](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file#swf-file)
 
+XML file
