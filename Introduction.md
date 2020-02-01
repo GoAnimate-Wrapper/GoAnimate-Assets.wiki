@@ -1,0 +1,4 @@
+# Introduction
+Alright, so you probably got here while looking through the repos on the GoAnimate-Wrapper group, and you are probably asking "What is this repo for?". Well, this repo is used to store assets from GoAnimate, and use them for GoAnimate Wrapper. Doing this allows the project the freedom of being flexible, and not stuck with what GoAnimate used. This allows us to make mods, add copyrighted themes, and much, much, more!
+
+From here, there are many places to start looking, but I highly suggest that you start in the [Store article](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store), since it contains information that will at least help you gain a better understanding of what this repo does.
