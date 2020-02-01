@@ -5,4 +5,4 @@ This contains documentation on most content in this repo.
 [Learn about the store folder](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
 
 ## To do
-There is ALOT of documentation still needed, however, I would refrain from updating the wiki, as a way to help stop misinformation.
+There is ALOT of documentation still needed, however, I would recommend you refrain from updating the wiki, as a precaution to help stop misinformation.
