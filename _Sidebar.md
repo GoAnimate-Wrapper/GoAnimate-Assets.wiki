@@ -7,7 +7,7 @@
 
 [Animation](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Animation-(Folder))
 
-[Static](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Store)
+[Static](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Static)
 
 ### File formats
 [.SWF](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
