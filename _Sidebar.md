@@ -17,8 +17,8 @@
 [.MO](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/MO-file)
 
 ### Active WIPS
-[Vidgets/Widgets](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+[Vidgets/Widgets](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Vidgets-Widgets)
 
-[CC Toon Adventure](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+[CC Toon Adventure](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/CC-Toon-Adventure)
 
-[Bug Fixes](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/SWF-file)
+[Bug Fixes](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Bug-Fixes)
