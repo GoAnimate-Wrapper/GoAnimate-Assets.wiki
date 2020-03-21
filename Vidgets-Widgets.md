@@ -1,12 +1,12 @@
 # Vidgets/Widgets
 ***
-**_DISCLAIMER! This page will undergo deletion as soon as this bug is fixed._**
+**_This page talks about a past bug._**
 ***
 ## Bug explanation
 The bug is missing files with certain images for Vidgets.
 ### Status
 ***
-This bug is being worked on.
+Finished
 ***
 ### Does this bug deserve a grounding?
 ***
