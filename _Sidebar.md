@@ -16,7 +16,7 @@
 
 [.MO](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/MO-file)
 
-### Active WIPS
+### Bugs & Planned Features
 [Vidgets/Widgets](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/Vidgets-Widgets)
 
 [CC Toon Adventure](https://github.com/GoAnimate-Wrapper/GoAnimate-Assets/wiki/CC-Toon-Adventure)
